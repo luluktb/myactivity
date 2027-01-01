@@ -37,7 +37,7 @@ Membutuhkan Android 8.0 atau lebih baru.
 - Tombol **+** menambah kegiatan. Isi dua dari tiga: mulai, selesai, durasi. Detail, uang, teman, dan tempat bisa ditambahkan.
 - Hari dimulai pukul 03.00.
 - **↶ ↷** membatalkan atau mengulangi perubahan.
-- **≡▾** memilih periode: harian, mingguan, bulanan, tahunan, atau rentang tanggal.
+- **≡▾** memilih periode (lihat [Filter periode](#filter-periode)).
 
 ### Analisis
 - Pilih semua aktivitas atau kategori tertentu.
@@ -57,10 +57,31 @@ Membutuhkan Android 8.0 atau lebih baru.
 - **Kategori Akun**: Cash, QRIS, online shop, kartu, tabungan, asuransi, dan investasi.
 - Kategori yang terhapus bisa dikembalikan lewat **Baru dihapus**.
 
-### Menu ☰
-- **Preferensi**, **Aturan rutin**, **Fokus / highlight**, dan bahasa (Indonesia/English).
-- **Ekspor laporan**: Excel atau CSV.
-- **Cadangkan & pulihkan**: simpan file cadangan ke Google Drive, lalu pulihkan kapan saja.
+### Menu ☰ (kiri atas)
+
+| Menu utama | Preferensi tampilan | Aturan rutin |
+|:---:|:---:|:---:|
+| <img src="screenshots/menu.png" width="240" alt="Menu utama"> | <img src="screenshots/preferensi.png" width="240" alt="Preferensi tampilan"> | <img src="screenshots/aturan.png" width="240" alt="Aturan rutin"> |
+
+| Fokus / highlight | Bahasa | Ekspor laporan |
+|:---:|:---:|:---:|
+| <img src="screenshots/fokus.png" width="240" alt="Fokus / highlight"> | <img src="screenshots/bahasa.png" width="240" alt="Bahasa"> | <img src="screenshots/ekspor.png" width="240" alt="Ekspor laporan"> |
+
+- **Preferensi**: tampilan rutinitas harian dan agenda (daftar atau per jam), serta warna ikon (sederhana atau berwarna).
+- **Aturan rutin**: kegiatan yang muncul otomatis pada jam dan hari tertentu.
+- **Fokus / highlight**: kategori yang dipilih mendapat tab sendiri di bagian bawah.
+- **Bahasa**: Indonesia atau English.
+- **Ekspor laporan**: Excel atau CSV, untuk semua data atau periode yang sedang dilihat.
+- **Cadangkan & pulihkan**: unduh file cadangan, simpan di Google Drive, lalu pulihkan kapan saja.
+- **Hapus & reset**, **Bantuan**, dan **Tentang**.
+
+| Cadangkan & pulihkan | Filter periode |
+|:---:|:---:|
+| <img src="screenshots/cadangan.png" width="240" alt="Cadangkan & pulihkan"> | <img src="screenshots/periode.png" width="240" alt="Filter periode"> |
+
+### Filter periode
+
+Tombol **≡▾** di kanan atas memilih periode: harian, 7 hari terakhir, mingguan, bulanan, 3 bulan, 6 bulan, tahunan, atau rentang tanggal. Total di bagian atas juga bisa ditampilkan atau disembunyikan.
 
 ## Data dan privasi
 
