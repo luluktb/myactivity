@@ -14,6 +14,20 @@ Aplikasi untuk merencanakan dan melacak kegiatan serta keuangan harian. Bisa dip
 
 *Data pada gambar hanya contoh.*
 
+## Kalender pembayaran, analisis keuangan, dan fokus
+
+| Kalender pembayaran | Fokus lebih dari 1 |
+|:---:|:---:|
+| <img src="screenshots/kalender-pembayaran.png" width="240" alt="Kalender pembayaran"> | <img src="screenshots/highlight.png" width="240" alt="Fokus lebih dari 1"> |
+
+| Analisis keuangan | Cash, QRIS, online shop |
+|:---:|:---:|
+| <img src="screenshots/keuangan.png" width="240" alt="Analisis keuangan"> | <img src="screenshots/keuangan-cara-bayar.png" width="240" alt="Cash, QRIS, online shop"> |
+
+- **Kalender pembayaran**: 💰 jadwal bayar dan 💵 uang masuk. Pencet tanggal untuk melihat rincian atau menambah pembayaran.
+- **Analisis keuangan**: pilih Pengeluaran, Pemasukan, atau Semua. Di pilihan Semua, transaksi dikelompokkan menurut cara bayar dan bisa dibuka rinciannya.
+- **Fokus / highlight**: bisa memilih lebih dari satu kategori. Semuanya muncul di tab Fokus, tinggal dipindah lewat tombol di bagian atas.
+
 ## Cara memasang
 
 ### Android (APK)
